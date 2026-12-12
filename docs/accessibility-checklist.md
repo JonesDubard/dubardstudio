@@ -1,6 +1,6 @@
 # Accessibility checklist — Dubard Studio
 
-Target posture: **WCAG 2.2 AA** (Verdant Engineering Handbook / website blueprint).
+Target posture: **WCAG 2.2 AA**.
 
 ## Foundation (Phase 0–1) — implement now
 

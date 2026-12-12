@@ -138,8 +138,6 @@ export type SiteSettings = {
   defaultSeoDescription?: string;
   /** Default Open Graph image path */
   ogImage?: string;
-  /** Canonical Verdant Holdings URL for footer / Verdant page */
-  verdantUrl?: string;
   /** Homepage studio teaser label */
   homeStudioLabel?: string;
   /** Homepage studio teaser heading */

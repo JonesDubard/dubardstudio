@@ -9,7 +9,7 @@ export function generateMetadata(): Metadata {
   return buildPageMetadata({
     title: 'Studio',
     description:
-      'Dubard Studio: a Verdant craft studio in Monrovia, working with Liberian, diaspora, and international clients on brand and digital outcomes that endure.',
+      'Dubard Studio: a craft studio in Monrovia, working with Liberian, diaspora, and international clients on brand and digital outcomes that endure.',
     path: '/studio/',
   });
 }
@@ -29,7 +29,7 @@ const PRINCIPLES = [
   },
   {
     title: 'Local reality, global standard',
-    body: 'Based in Monrovia and available worldwide. We understand Liberian and diaspora contexts, and we deliver to the same craft and accessibility bars as any Verdant enterprise.',
+    body: 'Based in Monrovia and available worldwide. We understand Liberian and diaspora contexts, and we deliver to the same craft and accessibility bars clients expect from a serious studio.',
   },
 ] as const;
 
@@ -134,10 +134,6 @@ export default function StudioPage() {
               <li>
                 <Link href="/work/">Selected work</Link>
                 <span>Business challenges and value delivered</span>
-              </li>
-              <li>
-                <Link href="/verdant/">Verdant Holdings</Link>
-                <span>How Dubard sits inside the ecosystem</span>
               </li>
             </ul>
           </section>

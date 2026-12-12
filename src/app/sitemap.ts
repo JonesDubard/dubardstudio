@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/',
     '/approach/',
     '/studio/',
-    '/verdant/',
+    '/careers/',
     '/contact/',
     '/book/',
     '/resources/',

@@ -40,9 +40,8 @@ export default function AccessibilityPage() {
           <section>
             <h2>Our commitment</h2>
             <p>
-              As a digital solutions firm within Verdant Holdings, we aim for this website to be
-              usable by as many people as possible. We target{' '}
-              <strong>WCAG 2.2 Level AA</strong> as our default posture for public pages.
+              As a digital solutions firm, we aim for this website to be usable by as many people as
+              possible. We target{' '}              <strong>WCAG 2.2 Level AA</strong> as our default posture for public pages.
             </p>
           </section>
 

@@ -43,10 +43,10 @@ Application reads via `src/lib/content.ts`. Prefer CMS fields over hardcoded JSX
 
 ## Phase 3 note
 
-- **Settings:** SEO defaults, OG image, Verdant URL, home bands, contact channels  
+- **Settings:** SEO defaults, OG image, home bands, contact channels  
 - **Services:** fit / non-fit (including Essential / Standard — no public prices)  
 - **Case studies:** business fields + optional `seoDescription`  
 - **Pages collection:** available in Decap for drafts; full route migration can continue later  
 - **Phone UX:** public site is optimized for thumb navigation (large taps, no iOS input zoom, full-width CTAs)
 
-**Do not put retainer prices in CMS.** Use `verdant-ecosystem/SUBSIDIARIES/dubard-studio/pricing-internal.md`.
+**Do not put retainer prices in CMS.** Keep pricing in internal docs outside this public site.

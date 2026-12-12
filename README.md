@@ -1,7 +1,7 @@
 # Dubard Studio — Portfolio Site
 
 Next.js 14 portfolio with Decap CMS for browser-based content editing.  
-**Evolving** toward Verdant website blueprint (see `docs/architecture.md`) — incremental, not a rewrite.
+See `docs/architecture.md` for hosting, styles, and IA notes.
 
 ---
 

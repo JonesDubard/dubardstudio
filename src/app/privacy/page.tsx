@@ -39,8 +39,8 @@ export default function PrivacyPage() {
           <section>
             <h2>Who we are</h2>
             <p>
-              Dubard Studio is a digital solutions firm and a company within Verdant Holdings. This
-              notice covers the public website and inquiries submitted through it.
+              Dubard Studio is a digital solutions firm. This notice covers the public website and
+              inquiries submitted through it.
             </p>
           </section>
 
@@ -51,7 +51,7 @@ export default function PrivacyPage() {
               <li>Name and email address</li>
               <li>Organization and role</li>
               <li>What you need help with and your project summary</li>
-              <li>Optional timeline, referral source, and whether you are a Verdant sister enterprise</li>
+              <li>Optional timeline and referral source</li>
             </ul>
             <p>
               If you email us or message us on WhatsApp, those platforms process the conversation
@@ -64,7 +64,6 @@ export default function PrivacyPage() {
             <p>We use inquiry details to:</p>
             <ul>
               <li>Respond to your request and assess fit</li>
-              <li>Route Verdant sister inquiries appropriately</li>
               <li>Operate and improve the website and our services</li>
               <li>Meet legal or accounting obligations when required</li>
             </ul>

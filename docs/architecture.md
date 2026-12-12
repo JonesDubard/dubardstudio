@@ -2,7 +2,7 @@
 
 **Status:** Evolving (Migration Phase 0–1)  
 **Decision:** Evolve existing Next.js app — not a rebuild.  
-**Doctrine:** Verdant Engineering Handbook + `WEBSITES/dubard-studio/*`
+**Doctrine:** Dubard Studio site architecture and handbook notes in `docs/`.
 
 ## Significant decisions
 

@@ -1,5 +1,4 @@
 // Netlify Forms: standard POST + redirect to /success/
-// Field set matches Verdant website blueprint (qualified inquiry).
 
 import Link from 'next/link';
 
@@ -93,26 +92,6 @@ export default function ContactForm({ email }: { email: string }) {
           <input type="text" name="referral" />
         </label>
       </div>
-
-      <fieldset className="form-fieldset">
-        <legend>
-          Verdant sister enterprise? <span className="optional">(optional)</span>
-        </legend>
-        <div className="form-radios">
-          <label className="form-radio">
-            <input type="radio" name="verdant-sister" value="yes" />
-            <span>Yes</span>
-          </label>
-          <label className="form-radio">
-            <input type="radio" name="verdant-sister" value="no" />
-            <span>No</span>
-          </label>
-          <label className="form-radio">
-            <input type="radio" name="verdant-sister" value="not-sure" />
-            <span>Not sure</span>
-          </label>
-        </div>
-      </fieldset>
 
       <p className="contact-privacy-note">
         By submitting, you agree we may use your details to respond to this inquiry.{' '}

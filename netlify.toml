@@ -11,6 +11,19 @@
     X-Frame-Options = "DENY"
     X-XSS-Protection = "1; mode=block"
 
+# Former Verdant Holdings relationship page → Studio
+[[redirects]]
+  from = "/verdant"
+  to = "/studio/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/verdant/*"
+  to = "/studio/"
+  status = 301
+  force = true
+
 # Static Decap HTML — do not route /admin through the Next React app
 [[redirects]]
   from = "/admin"

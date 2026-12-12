@@ -10,12 +10,14 @@ type BrandLogoProps = {
   textOnly?: boolean;
   /** Site title from CMS */
   title?: string;
+  /** Override Next/Image priority (header defaults true; footer should pass false) */
+  priority?: boolean;
 };
 
-const LOGO_SRC = '/brand/dubard-studio-logo.png';
+const LOGO_SRC = '/brand/dubard-studio-logo.svg';
 
 /**
- * Official wordmark. Logo lives at public/brand/dubard-studio-logo.png.
+ * Official wordmark. Logo lives at public/brand/dubard-studio-logo.svg.
  * Swap the file to update brand asset without code changes.
  */
 export default function BrandLogo({
@@ -24,6 +26,7 @@ export default function BrandLogo({
   className = '',
   textOnly = false,
   title = 'Dubard Studio',
+  priority,
 }: BrandLogoProps) {
   if (textOnly) {
     return <span className={`brand-text ${className}`.trim()}>{title}</span>;
@@ -34,6 +37,8 @@ export default function BrandLogo({
       ? { width: 320, height: 93, className: 'brand-logo brand-logo--hero' }
       : { width: 168, height: 49, className: 'brand-logo brand-logo--header' };
 
+  const usePriority = priority ?? (size === 'header' || size === 'hero');
+
   return (
     <Image
       src={LOGO_SRC}
@@ -41,7 +46,7 @@ export default function BrandLogo({
       width={dims.width}
       height={dims.height}
       className={`${dims.className} ${className}`.trim()}
-      priority={size === 'header' || size === 'hero'}
+      priority={usePriority}
     />
   );
 }

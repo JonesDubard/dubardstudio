@@ -12,7 +12,6 @@ Phase 2 introduced real App Router paths. Primary chrome no longer uses hash lin
 | `/services/` | Services |
 | `/approach/` | Approach |
 | `/studio/` | Studio |
-| `/verdant/` | Verdant relationship |
 | `/contact/` | Contact (primary inquiry) |
 | `/book/` | Consultation booking request (Wave A) |
 | `/resources/` | Resource library (Wave A) |
@@ -20,6 +19,12 @@ Phase 2 introduced real App Router paths. Primary chrome no longer uses hash lin
 | `/privacy/` | Privacy |
 | `/accessibility/` | Accessibility statement |
 | `/success/` | Form thank-you (`noindex`) |
+
+## Legacy redirects
+
+| From | To | Status |
+|------|-----|--------|
+| `/verdant/` | `/studio/` | 301 (see `netlify.toml`) |
 
 ## Hash fragments
 

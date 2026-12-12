@@ -8,7 +8,7 @@ export function generateMetadata(): Metadata {
   return buildPageMetadata({
     title: 'Approach',
     description:
-      'How Dubard Studio works: craft with consequence, accessibility as default, honest conversion, and Verdant-aligned integrity.',
+      'How Dubard Studio works: craft with consequence, accessibility as default, honest conversion, and integrity as default.',
     path: '/approach/',
   });
 }
@@ -25,10 +25,6 @@ const PRINCIPLES = [
   {
     title: 'Clarity converts honestly',
     body: 'We grow demand without burning trust. No dark patterns, no claims we cannot substantiate.',
-  },
-  {
-    title: 'Part of Verdant',
-    body: 'Dubard is a Verdant Holdings studio. We inherit Foundation standards and keep the Holding relationship honest and findable.',
   },
 ] as const;
 
@@ -56,7 +52,7 @@ const STEPS = [
 ] as const;
 
 /**
- * Approach: method, integrity, accessibility, Verdant alignment.
+ * Approach: method, integrity, accessibility.
  */
 export default function ApproachPage() {
   const settings = getSettings();
@@ -116,11 +112,6 @@ export default function ApproachPage() {
               ))}
             </ol>
           </section>
-
-          <p className="approach-verdant-note">
-            Learn how Dubard relates to the wider holdings on our{' '}
-            <Link href="/verdant/">Verdant</Link> page.
-          </p>
 
           <section className="approach-cta" aria-labelledby="approach-cta-heading">
             <h2 id="approach-cta-heading" className="section-title">

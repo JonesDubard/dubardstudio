@@ -25,7 +25,6 @@ collections:
           - { label: "Secondary CTA Label", name: secondaryCtaLabel, widget: string, required: false, default: "View selected work" }
           - { label: "Default SEO Description", name: defaultSeoDescription, widget: text, required: false }
           - { label: "Default OG / Social Image", name: ogImage, widget: image, required: false }
-          - { label: "Verdant Holdings URL", name: verdantUrl, widget: string, required: false }
           - { label: "Home — Studio teaser label", name: homeStudioLabel, widget: string, required: false }
           - { label: "Home — Studio teaser title", name: homeStudioTitle, widget: string, required: false }
           - { label: "Home — CTA band heading", name: homeCtaHeading, widget: string, required: false }

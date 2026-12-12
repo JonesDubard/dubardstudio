@@ -7,24 +7,21 @@ import { getSettings } from '@/lib/content';
 type SiteShellProps = {
   tagline: string;
   email: string;
-  /** Optional override; defaults to CMS settings.verdantUrl */
-  verdantUrl?: string;
   children: React.ReactNode;
 };
 
 /**
  * Shared chrome for marketing pages — skip link, header, main landmark, footer.
  */
-export default function SiteShell({ tagline, email, verdantUrl, children }: SiteShellProps) {
+export default function SiteShell({ tagline, email, children }: SiteShellProps) {
   const settings = getSettings();
-  const holdingUrl = verdantUrl ?? settings.verdantUrl;
 
   return (
     <>
       <SkipLink />
       <Header tagline={tagline} whatsapp={settings.whatsapp} />
       <main id="main-content">{children}</main>
-      <Footer email={email} verdantUrl={holdingUrl} />
+      <Footer email={email} />
       <BackToTop />
     </>
   );
