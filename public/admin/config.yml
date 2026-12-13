@@ -78,6 +78,9 @@ collections:
     label: People
     folder: content/people
     create: true
+    # Use the Name field for the filename so CMS never dumps all fields into the slug
+    # (Windows cannot open those ultra-long paths).
+    identifier_field: name
     slug: "{{slug}}"
     extension: md
     fields:
