@@ -19,7 +19,7 @@ export default function AboutSection({ settings, variant = 'page' }: AboutSectio
       <section className="section home-studio-teaser" id="home-studio" aria-labelledby="aboutHeading">
         <div className="container home-studio-inner">
           <span className="section-label">{label}</span>
-          <h2 id="aboutHeading" className="section-title">
+          <h2 id="aboutHeading" className="section-title" data-reveal="">
             {title}
           </h2>
           <p className="home-studio-copy">{settings.aboutPara1}</p>

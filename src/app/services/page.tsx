@@ -28,7 +28,7 @@ export default function ServicesPage() {
         <header className="services-hero" aria-labelledby="services-heading">
           <div className="container services-hero-inner">
             <span className="section-label">Offers</span>
-            <h1 id="services-heading" className="services-hero-title">
+            <h1 id="services-heading" className="services-hero-title" data-reveal="">
               How we help the business
             </h1>
             <p className="services-hero-lead">
@@ -42,7 +42,7 @@ export default function ServicesPage() {
           <ServicesSection services={services} variant="page" />
 
           <section className="services-cta" aria-labelledby="services-cta-heading">
-            <h2 id="services-cta-heading" className="section-title">
+            <h2 id="services-cta-heading" className="section-title" data-reveal="">
               Not sure which offer fits?
             </h2>
             <p className="section-desc">

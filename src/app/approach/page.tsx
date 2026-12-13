@@ -64,7 +64,7 @@ export default function ApproachPage() {
         <header className="approach-hero" aria-labelledby="approach-heading">
           <div className="container approach-hero-inner">
             <span className="section-label">Method</span>
-            <h1 id="approach-heading" className="approach-hero-title">
+            <h1 id="approach-heading" className="approach-hero-title" data-reveal="">
               How we work
             </h1>
             <p className="approach-hero-lead">
@@ -76,12 +76,12 @@ export default function ApproachPage() {
 
         <div className="container approach-page-body">
           <section className="approach-principles" aria-labelledby="principles-heading">
-            <h2 id="principles-heading" className="approach-section-title">
+            <h2 id="principles-heading" className="approach-section-title" data-reveal="">
               Principles that govern every engagement
             </h2>
             <ol className="approach-principle-list">
               {PRINCIPLES.map((item, index) => (
-                <li key={item.title} className="approach-principle">
+                <li key={item.title} className="approach-principle" data-reveal="">
                   <span className="approach-index" aria-hidden="true">
                     {String(index + 1).padStart(2, '0')}
                   </span>
@@ -95,12 +95,12 @@ export default function ApproachPage() {
           </section>
 
           <section className="approach-steps" aria-labelledby="steps-heading">
-            <h2 id="steps-heading" className="approach-section-title">
+            <h2 id="steps-heading" className="approach-section-title" data-reveal="">
               From first conversation to stewardship
             </h2>
             <ol className="approach-step-list">
               {STEPS.map((step, index) => (
-                <li key={step.title} className="approach-step">
+                <li key={step.title} className="approach-step" data-reveal="">
                   <span className="approach-index" aria-hidden="true">
                     {String(index + 1).padStart(2, '0')}
                   </span>
@@ -114,7 +114,7 @@ export default function ApproachPage() {
           </section>
 
           <section className="approach-cta" aria-labelledby="approach-cta-heading">
-            <h2 id="approach-cta-heading" className="section-title">
+            <h2 id="approach-cta-heading" className="section-title" data-reveal="">
               Ready to see if we are a fit?
             </h2>
             <p className="section-desc">

@@ -44,7 +44,14 @@ export default function TestimonialsCarousel({ items }: { items: Testimonial[] }
           <p className="testimonial-quote">{item.quote}</p>
           <div className="testimonial-author">
             {item.photo ? (
-              <Image src={item.photo} alt="" width={44} height={44} className="author-photo" />
+              <Image
+                src={item.photo}
+                alt=""
+                width={44}
+                height={44}
+                className="author-photo"
+                loading="lazy"
+              />
             ) : (
               <div className="author-photo-placeholder" aria-hidden="true">
                 {item.name.charAt(0)}

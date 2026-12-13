@@ -17,7 +17,7 @@ export default function WorkSection({ projects, variant = 'page' }: WorkSectionP
       <section id="home-work" className="section home-proof" aria-labelledby={headingId}>
         <div className="container">
           <span className="section-label">Outcomes</span>
-          <h2 id={headingId} className="section-title">
+          <h2 id={headingId} className="section-title" data-reveal="">
             Selected work
           </h2>
           <p className="section-desc">
@@ -28,7 +28,7 @@ export default function WorkSection({ projects, variant = 'page' }: WorkSectionP
             {projects.map(project => {
               const meta = [project.industry, project.client].filter(Boolean).join(' · ');
               return (
-                <li key={project.slug}>
+                <li key={project.slug} data-reveal="">
                   <Link href={`/work/${project.slug}/`} className="proof-item">
                     <div className="proof-media">
                       <Image
@@ -37,6 +37,7 @@ export default function WorkSection({ projects, variant = 'page' }: WorkSectionP
                         width={480}
                         height={300}
                         sizes="(max-width: 700px) 100vw, 280px"
+                        loading="lazy"
                       />
                     </div>
                     <div className="proof-body">

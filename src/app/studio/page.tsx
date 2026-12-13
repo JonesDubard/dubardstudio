@@ -83,6 +83,8 @@ export default function StudioPage() {
                         className="studio-person-photo"
                         width={96}
                         height={96}
+                        loading="lazy"
+                        decoding="async"
                       />
                     ) : null}
                     <div className="studio-person-copy">

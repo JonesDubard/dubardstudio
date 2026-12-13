@@ -2977,3 +2977,80 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Scroll reveal: visible until JS marks offscreen nodes pending. */
+[data-reveal].is-pending {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+:is(
+  .proof-list,
+  .home-offer-list,
+  .work-list,
+  .services-list,
+  .approach-principle-list,
+  .approach-step-list
+) > [data-reveal]:nth-child(2).is-visible {
+  transition-delay: 80ms;
+}
+
+:is(
+  .proof-list,
+  .home-offer-list,
+  .work-list,
+  .services-list,
+  .approach-principle-list,
+  .approach-step-list
+) > [data-reveal]:nth-child(3).is-visible {
+  transition-delay: 160ms;
+}
+
+:is(
+  .proof-list,
+  .home-offer-list,
+  .work-list,
+  .services-list,
+  .approach-principle-list,
+  .approach-step-list
+) > [data-reveal]:nth-child(4).is-visible {
+  transition-delay: 240ms;
+}
+
+:is(
+  .proof-list,
+  .home-offer-list,
+  .work-list,
+  .services-list,
+  .approach-principle-list,
+  .approach-step-list
+) > [data-reveal]:nth-child(5).is-visible {
+  transition-delay: 320ms;
+}
+
+:is(
+  .proof-list,
+  .home-offer-list,
+  .work-list,
+  .services-list,
+  .approach-principle-list,
+  .approach-step-list
+) > [data-reveal]:nth-child(6).is-visible {
+  transition-delay: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-reveal].is-pending,
+  [data-reveal].is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

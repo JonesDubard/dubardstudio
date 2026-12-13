@@ -29,7 +29,7 @@ export default function WorkIndexPage() {
         <header className="work-hero" aria-labelledby="work-heading">
           <div className="container work-hero-inner">
             <span className="section-label">Proof</span>
-            <h1 id="work-heading" className="work-hero-title">
+            <h1 id="work-heading" className="work-hero-title" data-reveal="">
               Work that moves the business
             </h1>
             <p className="work-hero-lead">
@@ -43,7 +43,7 @@ export default function WorkIndexPage() {
           <WorkIndex projects={projects} />
 
           <section className="work-cta" aria-labelledby="work-cta-heading">
-            <h2 id="work-cta-heading" className="section-title">
+            <h2 id="work-cta-heading" className="section-title" data-reveal="">
               Have a similar challenge?
             </h2>
             <p className="section-desc">

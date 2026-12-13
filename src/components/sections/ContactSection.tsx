@@ -58,7 +58,14 @@ export default function ContactSection({ settings, waLink }: ContactSectionProps
                   aria-label="LinkedIn"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src="/images/Icons/linkedin.png" alt="" />
+                  <img
+                    src="/images/Icons/linkedin.png"
+                    alt=""
+                    width={18}
+                    height={18}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               )}
               <a

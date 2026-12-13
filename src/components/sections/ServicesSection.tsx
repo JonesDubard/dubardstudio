@@ -20,7 +20,7 @@ export default function ServicesSection({ services, variant = 'page' }: Services
       >
         <div className="container">
           <span className="section-label">How we help</span>
-          <h2 id={headingId} className="section-title">
+          <h2 id={headingId} className="section-title" data-reveal="">
             Problems we solve
           </h2>
           <p className="section-desc">
@@ -30,7 +30,7 @@ export default function ServicesSection({ services, variant = 'page' }: Services
 
           <ul className="home-offer-list">
             {list.map(service => (
-              <li key={service.title} className="home-offer-item">
+              <li key={service.title} className="home-offer-item" data-reveal="">
                 <h3 className="home-offer-title">{service.title}</h3>
                 <p className="home-offer-tagline">{service.tagline}</p>
               </li>
@@ -54,7 +54,7 @@ export default function ServicesSection({ services, variant = 'page' }: Services
       </h2>
       <ol className="services-list">
         {list.map((service, index) => (
-          <li key={service.title} className="service-offer">
+          <li key={service.title} className="service-offer" data-reveal="">
             <article>
               <header className="service-offer-header">
                 <span className="service-offer-index" aria-hidden="true">

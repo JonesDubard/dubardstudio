@@ -25,7 +25,15 @@ export default function HeroSection({ settings }: HeroSectionProps) {
       {hasImage && (
         <div className="hero-media" aria-hidden="true">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={settings.heroImage!} alt="" className="hero-media-img" />
+          <img
+            src={settings.heroImage!}
+            alt=""
+            className="hero-media-img"
+            width={1200}
+            height={801}
+            decoding="async"
+            fetchPriority="high"
+          />
         </div>
       )}
 

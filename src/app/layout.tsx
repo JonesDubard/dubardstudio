@@ -4,6 +4,7 @@ import { getSettings } from '@/lib/content';
 import { buildPageMetadata } from '@/lib/seo';
 import { fontBody, fontDisplay, fontMono } from '@/lib/fonts';
 import NetlifyIdentity from '@/components/layout/NetlifyIdentity';
+import ScrollRevealInit from '@/components/layout/ScrollRevealInit';
 
 export async function generateMetadata(): Promise<Metadata> {
   const s = getSettings();
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         {children}
+        <ScrollRevealInit />
         <NetlifyIdentity />
       </body>
     </html>

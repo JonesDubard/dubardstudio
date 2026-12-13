@@ -18,6 +18,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             alt=""
             width={480}
             height={300}
+            loading="lazy"
           />
           {project.industry && <span className="project-badge">{project.industry}</span>}
         </div>

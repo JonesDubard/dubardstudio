@@ -25,6 +25,7 @@ export default function TestimonialsList({ items }: Props) {
                   width={48}
                   height={48}
                   className="quote-photo"
+                  loading="lazy"
                 />
               )}
               <div>

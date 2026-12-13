@@ -58,7 +58,7 @@ export default function WorkIndex({ projects }: WorkIndexProps) {
           {visible.map(project => {
             const meta = [project.industry, project.client].filter(Boolean).join(' · ');
             return (
-              <li key={project.slug}>
+              <li key={project.slug} data-reveal="">
                 <article>
                   <Link href={`/work/${project.slug}/`} className="work-item">
                     <div className="work-item-media">
@@ -68,6 +68,7 @@ export default function WorkIndex({ projects }: WorkIndexProps) {
                         width={640}
                         height={400}
                         sizes="(max-width: 800px) 100vw, 320px"
+                        loading="lazy"
                       />
                     </div>
                     <div className="work-item-body">

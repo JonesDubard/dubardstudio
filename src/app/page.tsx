@@ -40,7 +40,7 @@ export default async function Home() {
       <AboutSection settings={settings} variant="teaser" />
       <section className="section home-cta-band" aria-labelledby="home-cta-heading">
         <div className="container home-cta-inner">
-          <h2 id="home-cta-heading" className="section-title">
+          <h2 id="home-cta-heading" className="section-title" data-reveal="">
             {ctaHeading}
           </h2>
           <p className="section-desc">{ctaBody}</p>
