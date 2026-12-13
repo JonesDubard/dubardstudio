@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Inter } from 'next/font/google';
 import { getSettings } from '@/lib/content';
 import { buildPageMetadata } from '@/lib/seo';
 import { OPEN_AT, CLOSE_AT } from '@/lib/careersWindow';
@@ -8,13 +7,6 @@ import SiteShell from '@/components/layout/SiteShell';
 import ApplicationWindowBadge from '@/components/careers/ApplicationWindowBadge';
 import CareersApplyGate from '@/components/careers/CareersApplyGate';
 import './careers.css';
-
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-inter',
-  display: 'swap',
-});
 
 const PAGE_DESCRIPTION =
   'Join the SlipDesk Partner Program as an Account Manager. 10% commission. Applications open December 21, 2026 – January 21, 2027.';
@@ -106,7 +98,7 @@ export default function CareersPage() {
 
   return (
     <SiteShell tagline={settings.tagline} email={settings.email}>
-      <div className={`careers-page ${inter.variable}`}>
+      <div className="careers-page">
         <header className="careers-hero" aria-labelledby="careers-heading">
           <div className="container careers-hero-inner">
             {/* eslint-disable-next-line @next/next/no-img-element */}
