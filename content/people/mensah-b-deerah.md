@@ -1,5 +1,5 @@
 ---
-name: Mensah B. Deerah
+name: Deerah B. Mensah
 role: B2B Lead and CFO
 bio: Meet Ms. Deerah, our outstanding B2B Lead and CFO. She keeps our
   business-to-business communication current and effective while steering our
