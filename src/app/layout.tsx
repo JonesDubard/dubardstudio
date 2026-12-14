@@ -1,10 +1,15 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { getSettings } from '@/lib/content';
 import { buildPageMetadata } from '@/lib/seo';
 import { fontBody, fontDisplay, fontMono } from '@/lib/fonts';
 import NetlifyIdentity from '@/components/layout/NetlifyIdentity';
 import ScrollRevealInit from '@/components/layout/ScrollRevealInit';
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+};
 
 export async function generateMetadata(): Promise<Metadata> {
   const s = getSettings();
